@@ -4,7 +4,7 @@ Maps each learning outcome to the evidence in this repository and portfolio scre
 
 | Code | Criterion | Evidence (link / screenshot) | Status |
 |------|-----------|------------------------------|--------|
-| S1 | Communicate credibly (Show & Tell, demos) | PR descriptions; `knowledge-sharing-log.md` | 🟡 In progress |
+| S1 | Communicate credibly (Show & Tell, demos) | PR descriptions; `knowledge-sharing-log.md`,docs/adr/ (ADRs 0001–0004) | 🟡 In progress |
 | S4 | Initiate and facilitate knowledge sharing | `knowledge-sharing-log.md` | ⚪ Not started |
 | S9 | Cloud security tools & techniques in pipeline | `SECURITY.md`; screenshots 19–23 | 🟡 In progress |
 | S11 | Systematic problem solving (hypothesis/experiment) | `debugging-log.md` | 🟡 In progress |
